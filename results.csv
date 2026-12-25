@@ -1,0 +1,9 @@
+scenario,model,features,roc_auc,precision,recall
+no_risk_score,tree,29,0.76,0.8073,0.363
+no_risk_score,gaussian_nb,29,0.7287,0.5189,0.7376
+no_risk_score_or_payments,tree,27,0.6895,0.5979,0.2343
+no_risk_score_or_payments,gaussian_nb,27,0.6601,0.4884,0.7649
+no_scores_or_segments,tree,26,0.76,0.8073,0.363
+no_scores_or_segments,gaussian_nb,26,0.7274,0.5346,0.6568
+restricted,tree,24,0.6832,0.5706,0.2533
+restricted,gaussian_nb,24,0.6549,0.4886,0.7252
