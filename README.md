@@ -2,7 +2,7 @@
 
 **Users with a credit score below 550 defaulted 49.3% of the time. Above that line the rate was 8.7%.** A model that uses only application data scores 0.68 (ROC AUC), down from 0.76 when it can also see payment history.
 
-[Interactive case study (Indonesian)](https://prixanss.github.io/#karya-bnpl) · [Slide deck (PDF)](https://prixanss.github.io/berkas/bnpl.pdf)
+[Interactive case study (Indonesian)](https://diaznaufalargani.github.io/#karya-bnpl) · [Slide deck (PDF)](https://diaznaufalargani.github.io/berkas/bnpl.pdf)
 
 ![Default rate by credit score: 51.7%, 46.6% and 48.7% in the three bands up to 550, then 8.3% and 6.5%](images/credit-score.png)
 
